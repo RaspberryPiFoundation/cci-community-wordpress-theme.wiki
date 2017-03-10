@@ -1,12 +1,12 @@
-The documentation for api.codeclubworld.org are available here: http://docs.codeclubworldapiv2.apiary.io
+The documentation for api.codeclubworld.org is available here: http://docs.codeclubworldapiv2.apiary.io
 
-The interactive portion of these docs provide a mock API server - it's possible to send calls over to it to ensure you're seeing the correct responses in return.
+The interactive portion of these docs provides a mock API server - it's possible to send calls over to it to ensure you're seeing the correct responses in return.
 
-To do this, choose an endpoint / action:
+To do this, choose an endpoint / action, eg:
 
 ![](http://codeclub-international.s3.amazonaws.com/github-wiki-assets/api-endpoint-mock.png)
 
-You'll see a test URL near the top on the right (https://private-xxxxx-codeclubworldapiv2.apiary-mock.com/clubs). You can use that URL for mocking calls (ie. replace the value of CCW_API_URL in the theme's `inc/country-config.php` with that Apiary URL, minus the `/club` portion). Firing off calls to those mock URLs will return responses such as the following on club creation:
+You'll see a test URL near the top on the right (https://private-xxxxx-codeclubworldapiv2.apiary-mock.com/clubs). You can use this URL for mocking calls (ie. replace the value of CCW_API_URL in the theme's `inc/country-config.php` with that Apiary URL, minus the `/club` portion). Firing off calls to the mock server will return responses such as the following on club creation:
 
 ```
 HTTP/1.1 201 Created
